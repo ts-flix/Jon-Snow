@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fantasy Warrior Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased">
+  <section class="max-w-5xl mx-auto py-16 px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div>
+        <img src="Jon_Snow_Season_8.png" class="rounded-xl shadow-xl border border-gray-700" alt="Fantasy warrior portrait" />
+      </div>
+
+      <div>
+        <h1 class="text-4xl font-extrabold tracking-tight mb-3">Winter Realm Warrior</h1>
+        <p class="text-gray-300 leading-relaxed mb-6">
+          A lone guardian from the frozen lands, known for his resilience, honor, and unmatched mastery with the blade. His journey through the harsh wilderness shaped him into a symbol of hope and leadership.
+        </p>
+
+        <div class="space-y-4 text-gray-300">
+          <div>
+            <h2 class="font-semibold text-lg">Skills</h2>
+            <ul class="list-disc list-inside text-gray-400">
+              <li>Sword Mastery</li>
+              <li>Strategic Leadership</li>
+              <li>Survival in Extreme Terrain</li>
+              <li>Bravery & Loyalty</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="font-semibold text-lg">Role</h2>
+            <p class="text-gray-400">Protector of the Northern Realms</p>
+          </div>
+
+          <div>
+            <h2 class="font-semibold text-lg">Story</h2>
+            <p class="text-gray-400">Born amidst conflict, forged by cold and battles, he stands as a defender against looming darkness.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wallpaper Preview Section -->
+  <section class="max-w-5xl mx-auto pb-20 px-6">
+    <h2 class="text-3xl font-bold mb-6">Wallpapers</h2>
+    <div id="wallpaperContainer" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+
+    <script>
+      // JSON Wallpaper Data
+      const wallpapers = [
+        {
+          title: "Warrior MP4 Wallpaper",
+          type: "mp4",
+          preview: "Jon Snow 4k Live Wallpaper _ Game Of Thrones..gif",
+          file: "Jon Snow 4k Live Wallpaper _ Game Of Thrones..mp4"
+        },
+        {
+          title: "Warrior GIF Wallpaper",
+          type: "gif",
+          preview: "Jon Snow 4k Live Wallpaper _ Game Of Thrones..gif",
+          file: "Jon Snow 4k Live Wallpaper _ Game Of Thrones..gif"
+        }
+      ];
+
+      const container = document.getElementById('wallpaperContainer');
+
+      wallpapers.forEach(w => {
+        const card = document.createElement('div');
+        card.className = "bg-slate-800/50 border border-slate-700 rounded-xl p-4 shadow-lg";
+
+        card.innerHTML = `
+          <img src="${w.preview}" class="rounded-lg w-full h-64 object-cover mb-4" />
+          <h3 class="text-xl font-semibold mb-2">${w.title}</h3>
+          <p class="text-sm text-gray-400 mb-3">Format: ${w.type.toUpperCase()}</p>
+          <a href="${w.file}" download class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-md inline-block">Download</a>
+        `;
+
+        container.appendChild(card);
+      });
+    </script>
+  </section>
+</body>
+</html>
+</body>
+</html>
